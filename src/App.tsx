@@ -1,0 +1,14 @@
+import AdminDashboard from "./pages/AdminDashboard";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+
+function App() {
+  return (
+    <>
+      <AdminDashboard />
+      <ToastContainer position="top-right" autoClose={3000} theme="dark" />
+    </>
+  );
+}
+
+export default App;
